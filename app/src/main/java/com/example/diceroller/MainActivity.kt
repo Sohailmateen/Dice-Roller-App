@@ -63,7 +63,6 @@ fun DiceWithButtonAndImage(modifier: Modifier = Modifier){
     Column(
         modifier = modifier,
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center
     ) {
         Image(
             painter = painterResource(imageResource),
@@ -80,6 +79,9 @@ fun DiceWithButtonAndImage(modifier: Modifier = Modifier){
 
 @Preview
 @Composable
-fun DiceRollerApp(){
-    DiceWithButtonAndImage()
+fun DiceRollerApp() {
+    DiceWithButtonAndImage(modifier = Modifier
+        .fillMaxSize()
+        .wrapContentSize(Alignment.Center)
+    )
 }
